@@ -1,0 +1,49 @@
+/* ============================================================
+   TYPOGRAPHY — Le Nettoyeur
+   Display: Syne (geometric, bold, premium)
+   Sans:    Space Grotesk (UI + body)
+   Mono:    Space Mono (technical labels [01] · [SERVICE])
+   ============================================================ */
+:root {
+  --font-display: 'Syne', 'Space Grotesk', system-ui, sans-serif;
+  --font-sans:    'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-mono:    'Space Mono', ui-monospace, 'SFMono-Regular', monospace;
+
+  /* — Weights — */
+  --fw-regular: 400;
+  --fw-medium:  500;
+  --fw-semibold:600;
+  --fw-bold:    700;
+  --fw-extra:   800;
+
+  /* — Fluid type scale — */
+  --fs-display-xl: clamp(3.25rem, 7vw, 6rem);
+  --fs-display-lg: clamp(1.75rem, 5vw, 4rem);
+  --fs-h1:         clamp(2rem, 3.6vw, 3rem);
+  --fs-h2:         clamp(1.6rem, 2.6vw, 2.25rem);
+  --fs-h3:         clamp(1.25rem, 1.8vw, 1.5rem);
+  --fs-lead:       clamp(1.05rem, 1.4vw, 1.25rem);
+  --fs-body:       1rem;
+  --fs-sm:         0.875rem;
+  --fs-xs:         0.75rem;
+  --fs-label:      0.72rem;
+
+  /* — Line heights — */
+  --lh-tight:  0.98;
+  --lh-snug:   1.12;
+  --lh-normal: 1.5;
+  --lh-relaxed:1.65;
+
+  /* — Tracking — */
+  --tracking-tight:  -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide:   0.08em;
+  --tracking-label:  0.18em;
+}
+
+.ln-display { font-family: var(--font-display); font-weight: var(--fw-extra); line-height: var(--lh-tight); letter-spacing: var(--tracking-tight); }
+.ln-mono-label {
+  font-family: var(--font-mono); font-size: var(--fs-label);
+  text-transform: uppercase; letter-spacing: var(--tracking-label);
+  color: var(--text-muted);
+}

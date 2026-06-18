@@ -1,0 +1,29 @@
+/* ============================================================
+   EFFECTS — shadows, glows, transitions, motion
+   ============================================================ */
+:root {
+  /* — Shadows (dark UI: subtle, deep) — */
+  --shadow-sm:  0 1px 2px rgba(0,0,0,0.4);
+  --shadow-md:  0 8px 24px rgba(0,0,0,0.45);
+  --shadow-lg:  0 24px 60px rgba(0,0,0,0.55);
+  --shadow-card:0 12px 40px rgba(0,0,0,0.5);
+
+  /* — Yellow glow for primary CTA / highlights — */
+  --glow-yellow:     0 0 0 1px rgba(245,197,24,0.0), 0 10px 30px rgba(245,197,24,0.22);
+  --glow-yellow-sm:  0 6px 18px rgba(245,197,24,0.25);
+  --ring-accent:     0 0 0 3px rgba(245,197,24,0.35);
+
+  /* — Inner edge highlight (top sheen on dark cards) — */
+  --edge-top: inset 0 1px 0 rgba(255,255,255,0.05);
+
+  /* — Motion — */
+  --ease-out:   cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out:cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast:   140ms;
+  --dur-base:   240ms;
+  --dur-slow:   420ms;
+
+  /* — Signature cut-corner clip-paths (top-right & bottom-left chamfer) — */
+  --clip-tr: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%);
+  --clip-bl: polygon(0 0, 100% 0, 100% 100%, 18px 100%, 0 calc(100% - 18px));
+}
